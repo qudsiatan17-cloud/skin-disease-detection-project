@@ -1,0 +1,22 @@
+# Do NOT replace your whole pubspec.yaml.
+# Open your existing pubspec.yaml and add the lines marked below.
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8          # (already there)
+
+  # ---- ADD THESE 3 LINES ----
+  tflite_flutter: ^0.12.1
+  image_picker: ^1.2.3
+  image: ^4.5.4
+
+# ... keep dev_dependencies as they are ...
+
+flutter:
+  uses-material-design: true
+
+  # ---- ADD THIS ASSETS BLOCK (inside the flutter: section) ----
+  assets:
+    - assets/models/combined_EfficientNetB0.tflite
+    - assets/models/class_mapping.json
