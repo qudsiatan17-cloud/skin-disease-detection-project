@@ -1,0 +1,7 @@
+Copy combined_EfficientNetB0.tflite (15.33 MB) from Google Drive
+(MyDrive/Skin_Disease_Project/) into THIS folder:
+
+  assets/models/combined_EfficientNetB0.tflite
+
+The file name must match exactly (capital E, N, B).
+You can delete this text file afterwards.
